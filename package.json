@@ -10,6 +10,6 @@
     "resend": "^6.38.0"
   },
   "devDependencies": {
-    "@vercel/node": "^30.0.0"
+    "@vercel/node": "^44.0.0"
   }
 }
